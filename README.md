@@ -2,9 +2,9 @@
 
 Mission: "To put the-digi in Digital Monsters"
 
-# How to install locallt
+**How to install locally**
 - This is a PlatformIO/ESP32 Arduino project. Local commands are:
-```bash
+
 pio run                # Build firmware
 pio run --target upload # Flash to ESP32
 pio device monitor      # Open serial monitor
@@ -30,7 +30,7 @@ Customizable:
 - it should be easy to add new digimon/pets/evolution lines
 - it should be easy to change game mechanics and the UI
 
-# How to install 
+**How to install**
 ## on ESP32 (TTGO T-Display)
 Clone the Repo into VSCode/PlatformIO and just flash it to your device. Don't forget to configure your TFT_eSPI library properly (uncommenting/commenting the right line in user_setup_select.h). If you want to use Arduino IDE: the content of main.cpp is equal to arduinos *.ino files. 
 
