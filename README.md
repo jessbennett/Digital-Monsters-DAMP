@@ -5,9 +5,9 @@ Mission: "To put the-digi in Digital Monsters"
 **How to install locally**
 - This is a PlatformIO/ESP32 Arduino project. Local commands are:
 
-pio run                # Build firmware
-pio run --target upload # Flash to ESP32
-pio device monitor      # Open serial monitor
+- pio run                # Build firmware
+- pio run --target upload # Flash to ESP32
+- pio device monitor      # Open serial monitor
 
 This is an early version of a Digimon VPet for the ESP32 and other Arduino compatible devices
 At the moment there are just [TFT_eSPI](https://github.com/Bodmer/TFT_eSPI/) compatible Displays supported. But you can make your own Display working by just implementing an realization of the abstract DisplayAdapter Class with just 8 Methods.
